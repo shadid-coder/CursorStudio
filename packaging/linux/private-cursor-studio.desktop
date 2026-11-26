@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Private Cursor Studio
+GenericName=Cursor highlighter
+Comment=Offline cursor highlight, click ripples, spotlight and annotations for presentations and screen recordings
+Exec=private-cursor-studio
+Icon=private-cursor-studio
+Terminal=false
+Categories=Utility;AudioVideo;
+Keywords=cursor;highlight;presentation;obs;screen recording;
+StartupNotify=false

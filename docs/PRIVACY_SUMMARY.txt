@@ -1,0 +1,9 @@
+PRIVATE CURSOR STUDIO - PRIVACY SUMMARY
+- Works fully offline. The program has no networking code; it never contacts any server.
+- No telemetry, analytics, tracking, cloud features, account, or automatic updates.
+- No administrator rights are requested. No hidden or helper processes are started.
+- Keystroke display is OFF by default. When on, it shows shortcuts only (e.g. Ctrl+C) unless you choose "All keys".
+- Nothing is shown for password fields, password managers, sign-in/payment windows or apps you exclude.
+- Typed text is never logged, saved or transmitted. Only a few short key labels exist in memory for ~2 seconds.
+- Files written: settings.json, presets\*.json, app.log (events/errors only), crash.log (error code only).
+- Emergency hide (Ctrl+Alt+Shift+H) removes all overlays and all keyboard/mouse hooks immediately.

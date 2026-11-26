@@ -1,0 +1,2 @@
+typecheck_win: all Windows-layer files type-check against the stub headers
+exit=0

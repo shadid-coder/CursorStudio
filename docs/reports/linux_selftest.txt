@@ -1,0 +1,22 @@
+built build-lx/private-cursor-studio
+PASS  highlight ring: pixel on the ring is opaque
+PASS  highlight ring: centre stays transparent (the cursor stays visible)
+PASS  highlight ring: far corner untouched
+PASS  dashed / laser / disc / crosshair styles draw something
+PASS  all five highlight styles run without error
+PASS  ripple is drawn while it is alive
+PASS  ripple bounds contain the maximum radius
+PASS  spotlight hole: centre is transparent
+PASS  spotlight hole: outside is dimmed
+PASS  annotation pen stroke is drawn
+PASS  all annotation tools run without error
+PASS  keystroke pill, click counter and drawing banner render text
+PASS  every default shortcut maps to an X11 key (incl. Ctrl+Alt+Q quit)
+PASS  key display mapping round-trips letters and F-keys
+PASS  settings save + load round-trip
+PASS  keystroke privacy: plain typing is never shown in shortcut mode
+PASS  keystroke privacy: password-manager windows are blocked even for shortcuts
+INFO  no X display: window tests skipped
+
+17 passed, 0 failed
+exit=0

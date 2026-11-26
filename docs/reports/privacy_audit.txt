@@ -1,0 +1,29 @@
+PASS  No networking APIs/headers/libraries anywhere in the source or CMake
+PASS  No http(s)/ftp/ws URLs in code
+PASS  No child-process spawning (no hidden helper processes; Linux: only `xrandr --listmonitors`, read-only)
+PASS  ShellExecute only used to 'open' local folders/files
+PASS  ShellExecute confined to dashboard.cpp (data folder / log buttons)
+PASS  Manifest requests asInvoker (no elevation, no uiAccess)
+PASS  No code references elevation APIs
+PASS  Input hooks / raw input only in src/win/input.cpp
+PASS  Only WH_MOUSE_LL and WH_KEYBOARD_LL hooks are used
+PASS  Mouse hook handles button events only (no WM_MOUSEMOVE tracking)
+PASS  GetAsyncKeyState only polls mouse buttons (never keyboard keys)
+PASS  GetKeyState used only in input.cpp (caps lock) and dashboard.cpp (modifiers while capturing a shortcut)
+PASS  Synthetic (injected) keystrokes are ignored
+PASS  Keyboard events pass through DescribeKey() before being queued
+PASS  Keyboard hook installed only on demand (SetKeyboardHook)
+PASS  No Log() call references key labels / key codes / typed text
+PASS  File writers confined to store.cpp, platform.cpp, selftest.cpp, and the Linux log/autostart/pid files
+PASS  Linux: writes only app.log (data dir) and ~/.config/autostart/private-cursor-studio.desktop
+PASS  Linux: no keyboard grabbing of text (XGrabKeyboard) or X input recording (XRecord/XInput raw)
+PASS  Linux: key polling goes through DescribeKey (privacy policy) before anything is stored
+PASS  Linux: key polling only runs when the keystroke display is enabled
+PASS  selftest report contains only check names/results (no input or settings content)
+PASS  Registry touched only in platform.cpp (opt-in autostart, HKCU\...\Run)
+PASS  Registry hive is HKEY_CURRENT_USER only
+PASS  Keystroke display default is OFF
+PASS  Autostart default is OFF
+
+RESULT: ALL CHECKS PASSED
+exit=0
